@@ -64,6 +64,11 @@ func resourceList() [][]string {
 			{"csinodes", "CSINode"},                                                  // WON'T DO no simple example available
 			{"storageclasses", "sc", "StorageClass"},                                 // Done NOTE multiple examples at https://kubernetes.io/docs/concepts/storage/storage-classes/
 			{"volumeattachments", "VolumeAttachment"},                                // WON'T DO no example available
+			{"gatewayclasses", "GatewayClass"},                                       // Done
+			{"gateways", "Gateway"},                                                  // Done
+			{"httproutes", "HTTPRoute"},                                              // Done
+			{"grpcroutes", "GRPCRoute"},                                              // Done
+			{"tlsroutes", "TLSRoute"},                                                // Done
 			{"list", "List"},                                                         // Done manually added
 		}
 	}
